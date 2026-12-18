@@ -5,7 +5,7 @@
 
 <!-- typing animation -->
 <a href="https://github.com/moizambique">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&width=520&height=40&lines=Python+automation+for+real+workflows;Embedded+firmware+in+C+and+C%2B%2B;Backend+services+and+SQL+schemas" alt="Typing animation: Python automation for real workflows, embedded firmware in C and C++, backend services and SQL schemas" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&width=520&height=40&lines=Python+automation+for+real+workflows;Embedded+firmware+in+C+and+C%2B%2B;Test+fixtures+for+medical+device+V%26V" alt="Typing animation: Python automation for real workflows, embedded firmware in C and C++, test fixtures for medical device V&V" />
 </a>
 
 </div>
@@ -13,10 +13,10 @@
 <!-- about -->
 ## About me
 
-- I'm a software and systems engineer with a B.S. in computer science from the University of the Pacific.
-- At Abbott Laboratories I built a 5-fixture power automation system that runs 72-hour endurance cycles with no manual intervention.
-- Today I'm a software engineer at TWM Wholesale, where I write Python scripts that automate inventory and procurement work.
-- I work across embedded C/C++, Python automation, SQL-backed services and FDA-regulated test documentation.
+- I'm a software and systems engineer with an honors B.S. in computer science (GPA 3.83) from the University of the Pacific.
+- At Abbott Laboratories I built test fixtures for V&V on a Class III cardiac device program, including a power automation fixture that runs 72-hour unattended cycles.
+- At TWM Wholesale I built an e-commerce platform as the sole engineer and wrote 10+ Python scripts that saved 3-4 hours a day of manual data entry.
+- I work across Arduino C/C++, Python, SQL and FDA-regulated documentation.
 
 <!-- tools: badge row -->
 ## Tools I use
@@ -25,14 +25,13 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
@@ -56,7 +55,7 @@
 
 | Project | Outcome |
 | --- | --- |
-| [e2ee-messenger](https://github.com/moizambique/e2ee-messenger) | A privacy-first, end-to-end encrypted messaging app built with React Native and Go. |
+| [e2ee-messenger](https://github.com/moizambique/e2ee-messenger) | A team-built encrypted messenger using the Signal protocol (X3DH and Double Ratchet) with safety-number verification, built with React Native, Go and TypeScript. |
 | [Scripting-Automation-for-ASIC-Testing](https://github.com/moizambique/Scripting-Automation-for-ASIC-Testing) | A set of Python automation scripts that make testing an ASIC design easier. |
 | [automate-daily-email-reports](https://github.com/moizambique/automate-daily-email-reports) | A Python script that sends daily email reports automatically on a schedule. |
 
