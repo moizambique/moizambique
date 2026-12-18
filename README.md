@@ -29,3 +29,11 @@ B.S. Computer Science, Honors (GPA 3.83) -- University of the Pacific.
 ### GitHub Stats
 ![](https://github-readme-stats.vercel.app/api?username=moizambique&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=moizambique&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+
+<!-- snake: contribution graph animation -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moizambique/moizambique/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moizambique/moizambique/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/moizambique/moizambique/output/github-contribution-grid-snake.svg" />
+</picture>
