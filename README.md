@@ -5,7 +5,7 @@
 
 <!-- typing animation -->
 <a href="https://github.com/moizambique">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&width=520&height=40&lines=Python+automation+for+real+workflows;Embedded+firmware+in+C+and+C%2B%2B;Test+fixtures+for+medical+device+V%26V" alt="Typing animation: Python automation for real workflows, embedded firmware in C and C++, test fixtures for medical device V&V" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&width=520&height=40&lines=Python+automation+for+real+workflows;Embedded+firmware+in+C+and+C%2B%2B;Test+fixtures+for+medical+device+V%26V;Fault-injection+tested+firmware+updates" alt="Typing animation: Python automation for real workflows, embedded firmware in C and C++, test fixtures for medical device V&V" />
 </a>
 
 </div>
@@ -17,6 +17,7 @@
 - At Abbott Laboratories I built test fixtures for V&V on a Class III cardiac device program, including a power automation fixture that runs 72-hour unattended cycles.
 - At TWM Wholesale I built an e-commerce platform as the sole engineer and wrote 10+ Python scripts that saved 3-4 hours a day of manual data entry.
 - I work across Arduino C/C++, Python, SQL and FDA-regulated documentation.
+- Lately I build hardware-free embedded and medical-device V&V projects: requirements, hazard analysis, fault injection and traceability, with all tests running in CI.
 
 <!-- tools: badge row -->
 ## Tools I use
@@ -55,6 +56,8 @@
 
 | Project | Outcome |
 | --- | --- |
+| [firmware-update-vv](https://github.com/moizambique/firmware-update-vv) | A fail-safe A/B firmware update with a bootloader, verified by cutting power at every flash operation. 12 requirements traced to 97 tests, and a mutation check that catches all 12 injected bugs. Simulated V&V in C++17 and Python. |
+| [infusion-pump-vv](https://github.com/moizambique/infusion-pump-vv) | A simulated infusion pump controller that also runs as ARM Cortex-M4 firmware on an emulated STM32F4 in Renode. 15 requirements traced to 104 tests, with CI. |
 | [e2ee-messenger](https://github.com/moizambique/e2ee-messenger) | A team-built encrypted messenger using the Signal protocol (X3DH and Double Ratchet) with safety-number verification, built with React Native, Go and TypeScript. |
 | [Scripting-Automation-for-ASIC-Testing](https://github.com/moizambique/Scripting-Automation-for-ASIC-Testing) | A set of Python automation scripts that make testing an ASIC design easier. |
 | [automate-daily-email-reports](https://github.com/moizambique/automate-daily-email-reports) | A Python script that sends daily email reports automatically on a schedule. |
