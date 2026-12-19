@@ -58,9 +58,7 @@
 | --- | --- |
 | [firmware-update-vv](https://github.com/moizambique/firmware-update-vv) | A fail-safe A/B firmware update with a bootloader, verified by cutting power at every flash operation. 12 requirements traced to 97 tests, and a mutation check that catches all 12 injected bugs. Simulated V&V in C++17 and Python. |
 | [infusion-pump-vv](https://github.com/moizambique/infusion-pump-vv) | A simulated infusion pump controller that also runs as ARM Cortex-M4 firmware on an emulated STM32F4 in Renode. 15 requirements traced to 104 tests, with CI. |
-| [e2ee-messenger](https://github.com/moizambique/e2ee-messenger) | A team-built encrypted messenger using the Signal protocol (X3DH and Double Ratchet) with safety-number verification, built with React Native, Go and TypeScript. |
-| [Scripting-Automation-for-ASIC-Testing](https://github.com/moizambique/Scripting-Automation-for-ASIC-Testing) | A set of Python automation scripts that make testing an ASIC design easier. |
-| [automate-daily-email-reports](https://github.com/moizambique/automate-daily-email-reports) | A Python script that sends daily email reports automatically on a schedule. |
+| [moizambique.github.io](https://github.com/moizambique/moizambique.github.io) | My portfolio site: a static page with dark and light themes, project write-ups with real evidence, and search-engine metadata. Live at [moizambique.github.io](https://moizambique.github.io/). |
 
 <!-- contact: shields buttons -->
 ## Contact
